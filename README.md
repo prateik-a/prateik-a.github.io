@@ -64,4 +64,4 @@ a new date.
 
 ## Contact
 
-Questions about this policy: <your-email@example.com>
+Questions about this policy: <pratik.adkar@example.com>
